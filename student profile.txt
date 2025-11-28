@@ -1,0 +1,23 @@
+export default function StudentPage() {
+  const student = {
+    name: "John Doe",
+    roll: "23CS045",
+    department: "Computer Science",
+    image: "/profile.jpg"
+  };
+
+  return (
+    <div style={{ textAlign: "center", padding: "40px" }}>
+      
+      <img 
+        src={student.image} 
+        alt="profile"
+        style={{ width: "120px", borderRadius: "50%" }}
+      />
+
+      <h2>{student.name}</h2>
+      <p>Roll Number: {student.roll}</p>
+      <p>Department: {student.department}</p>
+    </div>
+  );
+}
